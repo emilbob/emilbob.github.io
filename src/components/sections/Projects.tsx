@@ -82,7 +82,6 @@ const GROUPS = [
         tag: "TEMPO",
         desc: "Buyer protection for stablecoin payments on Tempo. The buyer pays with a plain transfer from their own wallet; the chain holds the money until delivery, and a per-merchant arbiter contract can only release it to the merchant or refund the buyer — nobody, including Held, can send it anywhere else. Every order gets its own virtual address, so payments match orders at zero cost. Built for the Colosseum Crypto World's Fair, Tempo track.",
         stack: ["Solidity", "Foundry", "Tempo", "TypeScript", "React", "viem"],
-        github: "https://github.com/emilbob/held",
         live: "https://getheld.xyz",
       },
       {

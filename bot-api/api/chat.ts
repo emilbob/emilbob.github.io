@@ -97,7 +97,7 @@ or refund the buyer. Nobody, including Held, can send it anywhere else. Each ord
 gets its own virtual address, so payments match orders at no cost. Built for the
 Colosseum Crypto World's Fair, Tempo track.
 Stack: Solidity, Foundry, Tempo, TypeScript, React, viem.
-Code: https://github.com/emilbob/held · Demo: https://getheld.xyz
+Code: private · Demo: https://getheld.xyz
 
 **Substrate Node Probe** (2026) — Connects to a Substrate node over WebSocket and
 proves which chain it is actually serving by checking the genesis hash before
