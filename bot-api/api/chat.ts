@@ -139,11 +139,11 @@ Three Fiber and postprocessing, scored by slow GSAP motion and Lenis smooth-scro
 Stack: React Three Fiber, Three.js, GSAP, Lenis, postprocessing, TypeScript.
 Code: https://github.com/emilbob/Abyss · Demo: https://abyss-omega-five.vercel.app
 
-**Anima** (2026) — A deer spirit gathers from golden leaves on a moonlit island,
-breathes, and dissolves. An interactive Three.js scene on a seamless ten-second loop:
-move the pointer to drift the camera, click or tap to scatter the spirit. The same
-scene also renders a 15-second film.
-Stack: Three.js, GSAP, TypeScript, Vite.
+**Human in the Loop** (2026) — A storybook portfolio of films, motion design and
+creative coding; the site itself is styled "Human in da Loop". Each section is its own
+paper world, joined by procedural torn edges and hand-drawn SVG doodles. A WebGL reel
+transitions between films, and the Lab section runs a live Three.js piece.
+Stack: React, Three.js, GLSL, GSAP, Lenis, TypeScript.
 Code: private · Demo: https://www.humanindaloop.dev/
 
 ## Design principles (UI/UX section)
