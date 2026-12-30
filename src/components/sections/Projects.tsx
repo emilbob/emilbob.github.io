@@ -156,6 +156,16 @@ const GROUPS = [
         github: "https://github.com/emilbob/Abyss",
         live: "https://abyss-omega-five.vercel.app",
       },
+      {
+        index: "013",
+        title: "ANIMA",
+        category: "WebGL · Film",
+        year: "2026",
+        tag: "WEBGL",
+        desc: "A deer spirit gathers from golden leaves on a moonlit island, breathes, and dissolves. An interactive Three.js scene on a seamless ten-second loop: move the pointer to drift the camera, click or tap to scatter the spirit into a moonlit spiral. The same scene also renders a 15-second film, frame by frame.",
+        stack: ["Three.js", "GSAP", "TypeScript", "Vite"],
+        live: "https://www.humanindaloop.dev/",
+      },
     ],
   },
 ];
@@ -353,14 +363,16 @@ export default function Projects() {
                               </div>
                             </div>
                             <div className="flex items-center gap-4">
-                              <a
-                                href={p.github}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="font-mono text-2xs text-mist border border-smoke px-4 py-2 hover:border-ivory hover:text-ivory transition-all duration-200"
-                              >
-                                GitHub ↗
-                              </a>
+                              {"github" in p && (
+                                <a
+                                  href={(p as { github: string }).github}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="font-mono text-2xs text-mist border border-smoke px-4 py-2 hover:border-ivory hover:text-ivory transition-all duration-200"
+                                >
+                                  GitHub ↗
+                                </a>
+                              )}
                               {"live" in p && (
                                 <a
                                   href={(p as { live: string }).live}
